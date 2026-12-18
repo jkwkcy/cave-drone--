@@ -1,0 +1,13 @@
+221:        self.agents = [agent_factory(d.id, n_drones, dict(info)) for d in self.drones]
+504:        for d, agent in zip(self.drones, self.agents):
+647:        for d, agent in zip(self.drones, self.agents):
+t=   0.1s mode=approach battery=1.000
+t=   7.4s mode=explore battery=0.993
+t= 632.9s mode=return battery=0.448
+t= 805.1s mode=home battery=0.292
+t= 814.7s mode=landing battery=0.283
+wall=508s ticks=8222 mean=62ms p95=105ms max=851ms over100=5.6%
+SCORE {"mission": "rescue", "difficulty": "\ud558", "score": null, "lap_time_s": null, "success": false, "rescued_at_s": {}, "laps_s": {}, "artifacts_found": 0, "artifacts_total": 1, "returned": [0], "crashed": [], "crash_cause": {}, "collisions": [1], "worst_hit_ms": [0.37], "out_of_course": [], "battery_dead": [], "coverage": 0.0, "final_drift_m": [1.01], "distance_m": [981.7], "time_s": 822.2}
+battery_left 0.2768937673306307
+
+[exited with code 0]

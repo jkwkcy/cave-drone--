@@ -1,0 +1,43 @@
+pybullet build time: Oct 21 2025 10:47:45
+argv[0]=
+target hint off by 20.0 m [19.1, -0.6, 6.0]
+t=   0.1s mode=approach battery=1.000
+t=   5.5s mode=explore battery=0.995
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 440, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 509, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 239, in plan
+    occ = Pf > OCC_TH
+          ^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.16 MiB for an array with shape (1213436,) and data type bool
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 440, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 509, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 240, in plan
+    freem = Pf <= FREE_TH
+            ^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.16 MiB for an array with shape (1213436,) and data type bool
+
+t= 253.0s mode=return battery=0.762
+t= 409.3s mode=home battery=0.604
+t= 416.8s mode=landing battery=0.597
+wall=547s ticks=4221 mean=130ms p95=224ms max=766ms over100=71.6%
+SCORE {"mission": "rescue", "difficulty": "\ud558", "score": 422.1, "lap_time_s": 422.1, "success": true, "rescued_at_s": {"0": 246.1}, "laps_s": {"0": 422.1}, "artifacts_found": 1, "artifacts_total": 1, "returned": [0], "crashed": [], "crash_cause": {}, "collisions": [1], "worst_hit_ms": [0.41], "out_of_course": [], "battery_dead": [], "coverage": 0.036, "final_drift_m": [2.64], "distance_m": [879.4], "time_s": 422.1}
+battery_left 0.5922783897600734

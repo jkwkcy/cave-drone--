@@ -1,0 +1,3 @@
+pybullet build time: Oct 21 2025 10:47:45
+seed 5 {'success': False, 'lap_time_s': None, 'rescued_at_s': {0: 317.0}, 'crashed': [], 'crash_cause': {}, 'battery_dead': [0], 'out_of_course': [], 'returned': [], 'time_s': 1162.5} battery 0.0
+argv[0]=

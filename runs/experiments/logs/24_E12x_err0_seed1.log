@@ -1,0 +1,12 @@
+pybullet build time: Oct 21 2025 10:47:45
+override REPLAN_S 0.5
+override VZ_GAIN 2.0
+t=   0.1s mode=approach battery=1.000
+t=   5.5s mode=explore battery=0.995
+t= 192.9s mode=return battery=0.810
+t= 333.4s mode=home battery=0.665
+t= 341.2s mode=landing battery=0.657
+wall=294s ticks=3486 mean=84ms p95=145ms max=481ms over100=19.0%
+SCORE {"mission": "rescue", "difficulty": "\ud558", "score": 348.6, "lap_time_s": 348.6, "success": true, "rescued_at_s": {"0": 191.0}, "laps_s": {"0": 348.6}, "artifacts_found": 1, "artifacts_total": 1, "returned": [0], "crashed": [], "crash_cause": {}, "collisions": [1], "worst_hit_ms": [0.71], "out_of_course": [], "battery_dead": [], "coverage": 0.036, "final_drift_m": [0.81], "distance_m": [835.3], "time_s": 348.6}
+battery_left 0.6510436505271386
+argv[0]=

@@ -1,0 +1,10 @@
+pybullet build time: Oct 21 2025 10:47:45
+argv[0]=
+t=   0.1s mode=approach battery=1.000
+t=   5.5s mode=explore battery=0.995
+t= 226.2s mode=return battery=0.784
+t= 408.1s mode=home battery=0.603
+t= 416.7s mode=landing battery=0.595
+wall=650s ticks=4182 mean=155ms p95=247ms max=930ms over100=95.2%
+SCORE {"mission": "rescue", "difficulty": "\ud558", "score": 418.2, "lap_time_s": 418.2, "success": true, "rescued_at_s": {"0": 224.3}, "laps_s": {"0": 418.2}, "artifacts_found": 1, "artifacts_total": 1, "returned": [0], "crashed": [], "crash_cause": {}, "collisions": [1], "worst_hit_ms": [0.61], "out_of_course": [], "battery_dead": [], "coverage": 0.055, "final_drift_m": [3.46], "distance_m": [886.7], "time_s": 418.2}
+battery_left 0.59403184773779

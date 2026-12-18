@@ -1,0 +1,206 @@
+pybullet build time: Oct 21 2025 10:47:45
+MODE t=0.1 approach
+MODE t=5.6 explore
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 278, in plan
+    freem &= inbox.reshape(-1) | above | ~near.reshape(-1)
+                                         ^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.10 MiB for an array with shape (1156200,) and data type bool
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 278, in plan
+    freem &= inbox.reshape(-1) | above | ~near.reshape(-1)
+                                         ^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.13 MiB for an array with shape (1180800,) and data type bool
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 275, in plan
+    near = np.zeros(shp, bool)
+           ^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.13 MiB for an array with shape (164, 150, 48) and data type bool
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 259, in plan
+    occ = Pf > OCC_TH
+          ^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.13 MiB for an array with shape (1180800,) and data type bool
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 278, in plan
+    freem &= inbox.reshape(-1) | above | ~near.reshape(-1)
+                                         ^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.13 MiB for an array with shape (1180800,) and data type bool
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 260, in plan
+    freem = Pf <= FREE_TH
+            ^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.13 MiB for an array with shape (1180800,) and data type bool
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 259, in plan
+    occ = Pf > OCC_TH
+          ^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1007. KiB for an array with shape (1031424,) and data type bool
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 259, in plan
+    occ = Pf > OCC_TH
+          ^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1000. KiB for an array with shape (1023840,) and data type bool
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 259, in plan
+    occ = Pf > OCC_TH
+          ^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 994. KiB for an array with shape (1017360,) and data type bool
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 255, in plan
+    P = np.pad(sub, 2)                      # padding reads as unknown
+        ^^^^^^^^^^^^^^
+  File "C:\Users\User\miniforge3\envs\cave-drone\Lib\site-packages\numpy\lib\_arraypad_impl.py", line 842, in pad
+    padded, original_area_slice = _pad_simple(array, pad_width)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\miniforge3\envs\cave-drone\Lib\site-packages\numpy\lib\_arraypad_impl.py", line 115, in _pad_simple
+    padded = np.empty(new_shape, dtype=array.dtype, order=order)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 986. KiB for an array with shape (134, 157, 48) and data type int8
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 278, in plan
+    freem &= inbox.reshape(-1) | above | ~near.reshape(-1)
+             ~~~~~~~~~~~~~~~~~~^~~~~~~
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 919. KiB for an array with shape (940950,) and data type bool
+
+[drone 0] agent error:
+Traceback (most recent call last):
+  File "C:\work\cave-drone-sim\cavesim\sim.py", line 509, in step
+    cmd = agent.step(obs)
+          ^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 521, in step
+    v, look, spin = self.do_explore(obs, pos)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 600, in do_explore
+    self.path = self.plan(pos, goal, goal_r, frontier=True, window=PLAN_WINDOW, cover=cover)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\cave-drone-sim\agents\team1.py", line 260, in plan
+    freem = Pf <= FREE_TH
+            ^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.07 MiB for an array with shape (1123632,) and data type bool
+
+MODE t=182.6 return
+MODE t=327.6 home
+MODE t=341.8 landing
+SCORE 342.4 True rescued {0: 180.3} worst [0.0] final_dist 0.54
+argv[0]=

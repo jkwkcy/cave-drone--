@@ -1,0 +1,47 @@
+t=  310 true=[151.1, -182.8, 7.6] drift=[-3.3, -1.5, -0.3] mode=explore stage=0 goal=[146.0, -183.0, 8.0] path=9 plans=[(True, 14), (True, 12), (True, 10), (True, 11)] banned=0 bat=0.72
+t=  320 true=[150.1, -180.4, 5.4] drift=[-3.4, -1.4, -0.3] mode=explore stage=0 goal=[146.0, -182.0, 2.0] path=11 plans=[(True, 21), (True, 17), (True, 14), (True, 11)] banned=0 bat=0.71
+t=  330 true=[151.1, -179.8, 8.7] drift=[-3.4, -1.5, -0.3] mode=explore stage=0 goal=[148.0, -181.0, 11.0] path=8 plans=[(True, 22), (True, 17), (True, 13), (True, 10)] banned=0 bat=0.71
+t=  340 true=[150.2, -180.4, 3.6] drift=[-3.4, -1.5, -0.3] mode=explore stage=0 goal=[141.0, -179.0, 2.0] path=23 plans=[(True, 34), (True, 31), (True, 28), (True, 25)] banned=0 bat=0.70
+t=  350 true=[146.1, -176.0, 7.0] drift=[-3.4, -1.5, -0.2] mode=explore stage=0 goal=[143.0, -177.0, 9.0] path=6 plans=[(True, 13), (True, 9), (True, 9), (True, 6)] banned=0 bat=0.69
+t=  360 true=[145.7, -173.3, 11.7] drift=[-3.5, -1.6, -0.2] mode=explore stage=0 goal=[147.0, -173.0, 12.0] path=26 plans=[(True, 16), (True, 12), (True, 8), (True, 27)] banned=0 bat=0.68
+t=  370 true=[148.4, -179.1, 10.8] drift=[-3.4, -1.6, -0.3] mode=explore stage=0 goal=[145.0, -181.0, 14.0] path=9 plans=[(True, 25), (True, 22), (True, 15), (True, 10)] banned=0 bat=0.67
+t=  380 true=[151.1, -180.3, 10.0] drift=[-3.4, -1.5, -0.3] mode=explore stage=0 goal=[148.0, -174.0, 8.0] path=35 plans=[(True, 50), (True, 45), (True, 40), (True, 35)] banned=0 bat=0.66
+t=  390 true=[151.3, -172.4, 9.1] drift=[-3.6, -1.4, -0.2] mode=explore stage=0 goal=[148.0, -174.0, 10.0] path=4 plans=[(True, 20), (True, 15), (True, 9), (True, 6)] banned=0 bat=0.65
+t=  400 true=[152.2, -172.2, 6.5] drift=[-3.5, -1.4, -0.2] mode=explore stage=0 goal=[148.0, -180.0, 16.0] path=48 plans=[(True, 62), (True, 58), (True, 55), (True, 51)] banned=0 bat=0.64
+t=  410 true=[151.1, -178.7, 10.3] drift=[-3.4, -1.5, -0.2] mode=explore stage=0 goal=[148.0, -180.0, 16.0] path=15 plans=[(True, 30), (True, 23), (True, 18), (True, 15)] banned=0 bat=0.64
+t=  420 true=[151.2, -178.8, 9.7] drift=[-3.4, -1.5, -0.2] mode=explore stage=0 goal=[143.0, -176.0, 15.0] path=37 plans=[(True, 48), (True, 47), (True, 42), (True, 39)] banned=0 bat=0.63
+t=  430 true=[146.2, -174.8, 12.6] drift=[-3.5, -1.6, -0.2] mode=explore stage=0 goal=[143.0, -176.0, 15.0] path=6 plans=[(True, 20), (True, 14), (True, 10), (True, 7)] banned=0 bat=0.62
+t=  440 true=[149.8, -168.1, 8.8] drift=[-3.6, -1.5, -0.2] mode=explore stage=0 goal=[146.0, -164.0, 7.0] path=19 plans=[(True, 35), (True, 29), (True, 22), (True, 19)] banned=0 bat=0.61
+t=  450 true=[152.8, -160.2, 5.0] drift=[-3.7, -1.5, -0.2] mode=explore stage=0 goal=[150.0, -161.0, 2.0] path=10 plans=[(True, 15), (True, 17), (True, 13), (True, 13)] banned=0 bat=0.60
+t=  460 true=[145.7, -154.1, 6.7] drift=[-3.9, -1.7, -0.2] mode=explore stage=0 goal=[139.0, -155.0, 8.0] path=12 plans=[(True, 10), (True, 20), (True, 17), (True, 14)] banned=0 bat=0.59
+t=  470 true=[146.8, -155.0, 6.5] drift=[-3.9, -1.7, -0.3] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=89 plans=[(True, 106), (True, 100), (True, 95), (True, 89)] banned=0 bat=0.58
+t=  480 true=[152.4, -167.4, 6.1] drift=[-3.7, -1.6, -0.3] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=52 plans=[(True, 72), (True, 66), (True, 61), (True, 55)] banned=0 bat=0.57
+t=  490 true=[152.6, -176.3, 10.3] drift=[-3.5, -1.6, -0.4] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=17 plans=[(True, 34), (True, 29), (True, 23), (True, 19)] banned=0 bat=0.57
+t=  500 true=[152.7, -176.6, 15.9] drift=[-3.5, -1.6, -0.5] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=0 plans=[(True, 11), (True, 8), (True, 0), (False, 0)] banned=0 bat=0.56
+t=  510 true=[152.7, -176.6, 16.2] drift=[-3.5, -1.6, -0.5] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=0 plans=[(True, 0), (False, 0), (True, 0), (False, 0)] banned=0 bat=0.55
+t=  520 true=[152.4, -176.5, 16.4] drift=[-3.5, -1.7, -0.4] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=0 plans=[(True, 0), (False, 0), (True, 0), (False, 0)] banned=0 bat=0.54
+t=  530 true=[152.7, -176.6, 16.3] drift=[-3.5, -1.7, -0.4] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=0 plans=[(True, 0), (False, 0), (True, 0), (False, 0)] banned=0 bat=0.53
+t=  540 true=[152.6, -176.6, 16.5] drift=[-3.5, -1.7, -0.5] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=0 plans=[(True, 0), (False, 0), (True, 0), (False, 0)] banned=0 bat=0.52
+t=  550 true=[152.6, -176.6, 16.3] drift=[-3.5, -1.6, -0.4] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=0 plans=[(True, 0), (False, 0), (True, 0), (False, 0)] banned=0 bat=0.51
+t=  560 true=[152.6, -176.7, 16.4] drift=[-3.5, -1.6, -0.5] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=0 plans=[(True, 0), (False, 0), (True, 0), (False, 0)] banned=0 bat=0.51
+t=  570 true=[152.4, -176.4, 16.3] drift=[-3.5, -1.6, -0.5] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=0 plans=[(True, 0), (False, 0), (True, 0), (False, 0)] banned=0 bat=0.50
+t=  580 true=[152.7, -176.5, 16.3] drift=[-3.5, -1.6, -0.5] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=0 plans=[(True, 0), (False, 0), (True, 0), (False, 0)] banned=0 bat=0.49
+t=  590 true=[152.5, -176.6, 16.4] drift=[-3.5, -1.6, -0.5] mode=explore stage=0 goal=[149.0, -178.0, 17.0] path=0 plans=[(True, 0), (False, 0), (True, 0), (False, 0)] banned=0 bat=0.48
+t=  600 true=[152.6, -176.6, 14.7] drift=[-3.5, -1.6, -0.5] mode=return stage=0 goal=None path=596 plans=[(False, 0), (True, 0), (False, 0), (False, 0)] banned=0 bat=0.47
+t=  610 true=[152.4, -176.7, 11.6] drift=[-3.5, -1.6, -0.5] mode=return stage=0 goal=None path=593 plans=[(False, 0)] banned=0 bat=0.46
+t=  620 true=[152.3, -176.4, 12.7] drift=[-3.6, -1.7, -0.5] mode=return stage=1 goal=None path=594 plans=[(False, 0)] banned=0 bat=0.46
+t=  630 true=[152.3, -176.4, 13.0] drift=[-3.5, -1.7, -0.5] mode=return stage=1 goal=None path=595 plans=[] banned=0 bat=0.45
+t=  640 true=[152.3, -176.4, 13.3] drift=[-3.5, -1.7, -0.5] mode=return stage=1 goal=None path=605 plans=[] banned=0 bat=0.44
+t=  650 true=[147.7, -169.6, 13.2] drift=[-3.7, -1.8, -0.5] mode=return stage=2 goal=None path=0 plans=[] banned=0 bat=0.43
+t=  660 true=[146.7, -168.3, 10.1] drift=[-3.8, -1.8, -0.5] mode=return stage=2 goal=None path=0 plans=[] banned=0 bat=0.42
+t=  670 true=[147.0, -167.8, 9.6] drift=[-3.7, -1.8, -0.5] mode=return stage=2 goal=None path=0 plans=[] banned=0 bat=0.41
+t=  680 true=[146.9, -168.0, 9.0] drift=[-3.8, -1.8, -0.4] mode=return stage=2 goal=None path=0 plans=[] banned=0 bat=0.40
+t=  690 true=[146.7, -168.0, 9.1] drift=[-3.9, -1.8, -0.5] mode=return stage=2 goal=None path=0 plans=[] banned=0 bat=0.40
+t=  700 true=[146.7, -168.2, 8.7] drift=[-3.8, -1.8, -0.5] mode=return stage=2 goal=None path=0 plans=[] banned=0 bat=0.39
+t=  710 true=[147.1, -167.5, 8.1] drift=[-3.9, -1.8, -0.5] mode=return stage=2 goal=None path=0 plans=[] banned=0 bat=0.38
+t=  720 true=[146.6, -167.7, 9.4] drift=[-3.9, -1.8, -0.4] mode=return stage=2 goal=None path=0 plans=[] banned=0 bat=0.37
+t=  730 true=[147.8, -168.4, 12.1] drift=[-3.9, -1.8, -0.4] mode=return stage=2 goal=None path=0 plans=[] banned=0 bat=0.36
+t=  740 true=[148.2, -168.8, 12.4] drift=[-3.8, -1.8, -0.3] mode=return stage=2 goal=None path=0 plans=[] banned=0 bat=0.35
+SCORE {"mission": "rescue", "difficulty": "\ud558", "score": null, "lap_time_s": null, "success": false, "rescued_at_s": {}, "laps_s": {}, "artifacts_found": 0, "artifacts_total": 1, "returned": [], "crashed": [0], "crash_cause": {"0": "flipped by a 0.3 m/s hit"}, "collisions": [19], "worst_hit_ms": [1.95], "out_of_course": [], "battery_dead": [], "coverage": 0.0, "final_drift_m": [4.25], "distance_m": [808.3], "time_s": 741.9}
+
+[exited with code 0]

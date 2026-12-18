@@ -1,0 +1,18 @@
+pybullet build time: Oct 21 2025 10:47:45
+MODE t=0.1 approach
+MODE t=5.5 explore
+MODE t=138.9 search
+MODE t=184.9 return
+MODE t=343.1 home
+MODE t=353.1 landing
+HIT #1 0.37 m/s
+   t=352.4 home pos=[-0.8, 0.4, 0.6] vel=[-0.1, 0.1, -0.4] cmd=[-0.2, 0.1, -0.4]
+   t=352.5 home pos=[-0.9, 0.4, 0.3] vel=[-0.2, 0.2, -0.4] cmd=[-0.2, 0.1, -0.4]
+   t=352.6 home pos=[-0.9, 0.4, 0.3] vel=[-0.2, 0.4, -0.3] cmd=[-0.0, 0.1, -0.4]
+   t=352.7 home pos=[-0.9, 0.4, 0.3] vel=[-0.2, 0.6, -0.3] cmd=[0.0, -0.2, -0.4]
+   t=352.8 home pos=[-0.9, 0.4, 0.3] vel=[-0.2, 0.7, -0.3] cmd=[0.1, -0.1, -0.4]
+   t=352.9 home pos=[-0.9, 0.4, 0.3] vel=[-0.1, 0.8, -0.3] cmd=[0.1, 0.1, -0.4]
+   t=353.0 home pos=[-1.0, 0.7, 0.1] vel=[0.0, 0.8, -0.4] cmd=[-0.0, 0.1, -0.4]
+   t=353.1 landing pos=[-1.0, 0.7, 0.1] vel=[0.1, 0.7, 0.0] cmd=[0.0, 0.0, 0.0]
+SCORE 353.2 True rescued {0: 184.1} worst [0.37] final_dist 1.23
+argv[0]=

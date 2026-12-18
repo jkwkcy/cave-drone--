@@ -1,0 +1,8 @@
+pybullet build time: Oct 21 2025 10:47:45
+MODE t=0.1 approach
+MODE t=5.6 explore
+MODE t=158.5 return
+MODE t=291.9 home
+MODE t=301.4 landing
+SCORE 305.1 True rescued {0: 157.5} worst [0.0] final_dist 1.49
+argv[0]=

@@ -1,0 +1,12 @@
+pybullet build time: Oct 21 2025 10:47:45
+override V_RETURN 3.0
+override V_CRUISE 3.0
+t=   0.1s mode=approach battery=1.000
+t=   5.6s mode=explore battery=0.995
+t= 224.9s mode=return battery=0.784
+t= 364.3s mode=home battery=0.637
+t= 373.0s mode=landing battery=0.629
+wall=525s ticks=3785 mean=139ms p95=222ms max=491ms over100=79.1%
+SCORE {"mission": "rescue", "difficulty": "\ud558", "score": 378.5, "lap_time_s": 378.5, "success": true, "rescued_at_s": {"0": 222.8}, "laps_s": {"0": 378.5}, "artifacts_found": 1, "artifacts_total": 1, "returned": [0], "crashed": [], "crash_cause": {}, "collisions": [1], "worst_hit_ms": [0.39], "out_of_course": [], "battery_dead": [], "coverage": 0.055, "final_drift_m": [1.0], "distance_m": [870.6], "time_s": 378.5}
+battery_left 0.6246727339009347
+argv[0]=

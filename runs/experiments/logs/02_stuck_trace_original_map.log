@@ -1,0 +1,8 @@
+pybullet build time: Oct 21 2025 10:47:45
+t=   20 pos=[20.0, -4.0, 5.0] mode=explore goal=[20.0, -4.0, 6.0] bat=0.98 closest=267
+t=   40 pos=[35.0, -4.0, 3.0] mode=explore goal=[39.0, -4.0, 3.0] bat=0.96 closest=260
+t=   60 pos=[58.0, -8.0, 3.0] mode=explore goal=[54.0, -10.0, 1.0] bat=0.95 closest=248
+t=   80 pos=[55.0, -4.0, 7.0] mode=explore goal=[54.0, -4.0, 7.0] bat=0.93 closest=247
+t=  100 pos=[55.0, -4.0, 7.0] mode=explore goal=[54.0, -4.0, 7.0] bat=0.91 closest=247
+t=  120 pos=[55.0, -4.0, 7.0] mode=explore goal=[55.0, -4.0, 7.0] bat=0.90 closest=247
+t=  140 pos=[55.0, -4.0, 7.0] mode=explore goal=[55.0, -4.0, 7.0] bat=0.88 closest=247

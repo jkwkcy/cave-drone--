@@ -1,0 +1,33 @@
+pybullet build time: Oct 21 2025 10:47:45
+SCORE 315.2 True rescued {0: 164.2}
+
+[approach] 5s  path 12m  mean |v|xy 2.30  mean |vz| 0.06
+  time with xy<1: 0s  1-2: 0s  >=2: 5s
+  vertical-dominant (|vz|>0.7): 0s, of which xy<1: 0s
+  commanded xy before safety mean 2.43, after 2.43; ticks safety cut xy>0.5: 0s
+  commanded z before 0.05 after 0.05; ticks safety cut z>0.3: 0s
+
+[explore] 159s  path 414m  mean |v|xy 2.54  mean |vz| 0.45
+  time with xy<1: 3s  1-2: 14s  >=2: 142s
+  vertical-dominant (|vz|>0.7): 40s, of which xy<1: 2s
+  commanded xy before safety mean 2.71, after 2.64; ticks safety cut xy>0.5: 5s
+  commanded z before 0.60 after 0.53; ticks safety cut z>0.3: 13s
+
+[return] 138s  path 370m  mean |v|xy 2.59  mean |vz| 0.45
+  time with xy<1: 5s  1-2: 7s  >=2: 126s
+  vertical-dominant (|vz|>0.7): 27s, of which xy<1: 5s
+  commanded xy before safety mean 2.68, after 2.61; ticks safety cut xy>0.5: 3s
+  commanded z before 0.52 after 0.46; ticks safety cut z>0.3: 9s
+
+[home] 12s  path 17m  mean |v|xy 1.26  mean |vz| 0.40
+  time with xy<1: 6s  1-2: 1s  >=2: 5s
+  vertical-dominant (|vz|>0.7): 3s, of which xy<1: 0s
+  commanded xy before safety mean 1.25, after 1.17; ticks safety cut xy>0.5: 0s
+  commanded z before 0.47 after 0.46; ticks safety cut z>0.3: 0s
+
+[landing] 0s  path 0m  mean |v|xy 0.38  mean |vz| 0.41
+  time with xy<1: 0s  1-2: 0s  >=2: 0s
+  vertical-dominant (|vz|>0.7): 0s, of which xy<1: 0s
+  commanded xy before safety mean 0.46, after 0.17; ticks safety cut xy>0.5: 0s
+  commanded z before 0.25 after 0.25; ticks safety cut z>0.3: 0s
+argv[0]=
